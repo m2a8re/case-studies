@@ -9,24 +9,24 @@
 
 ## Product design and UX
 - [URBANOVA](https://github.com/m2a8re/urbanova-case-study)
-- [Slinder](Slinder.md)
-- [Sejily](Sejily.md)
-- [Rukn HR](Rukn-HR.md)
-- [Anatomy Lab](Anatomy-Lab.md)
+- [Slinder](https://github.com/m2a8re/slinder-case-study)
+- [Sejily](https://github.com/m2a8re/sejily-case-study)
+- [Rukn HR](https://github.com/m2a8re/rukn-hr-case-study)
+- [Anatomy Lab](https://github.com/m2a8re/anatomy-lab-case-study)
 - [Tariqak](https://github.com/m2a8re/Tariqak)
-- [ECOVA](ECOVA.md)
-- [Cinemate](Cinemate.md)
-- [Sala](Sala.md)
+- [ECOVA](https://github.com/m2a8re/ecova-case-study)
+- [Cinemate](https://github.com/m2a8re/cinemate-case-study)
+- [Sala](https://github.com/m2a8re/sala-case-study)
 
 ## Brand and web
-- [BADAL](BADAL.md)
-- [NUIT Fragrances](NUIT-Fragrances.md)
+- [BADAL](https://github.com/m2a8re/badal-case-study)
+- [NUIT Fragrances](https://github.com/m2a8re/nuit-fragrances-case-study)
 
 ## Project management and leadership
 - [MEGFAIR 2.0](https://github.com/m2a8re/megfair-case-study)
-- [MEGFAIR 1.0](MEGFAIR-1.md)
-- [Skill Sparks](Skill-Sparks.md)
-- [PM Circle](PM-Circle.md)
-- [Mega Podcast](Mega-Podcast.md)
-- [Magicoders](Magicoders.md)
+- [MEGFAIR 1.0](https://github.com/m2a8re/megfair-1-case-study)
+- [Skill Sparks](https://github.com/m2a8re/skill-sparks-case-study)
+- [PM Circle](https://github.com/m2a8re/pm-circle-case-study)
+- [Mega Podcast](https://github.com/m2a8re/mega-podcast-case-study)
+- [Magicoders](https://github.com/m2a8re/magicoders-case-study)
 
